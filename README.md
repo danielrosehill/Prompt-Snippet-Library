@@ -1,3 +1,5 @@
+> **Archived 2026-11-29.** These prompts were merged, deduplicated and maintained in the Claude Code plugin [Prompt-Engineering-Library](https://github.com/danielrosehill/Prompt-Engineering-Library). This repo is kept read-only for reference.
+
 # Prompt Snippet Library
 
 A curated collection of reusable prompt snippets for system prompts, workflows, and AI agents. Each snippet includes both text and JSON integration examples.
